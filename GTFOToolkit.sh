@@ -1,5 +1,7 @@
 #!/bin/bash
 
+VERSION="1.0.0"
+
 CAPABILITIES=("cap_dac_read_search" "cap_dac_override" "cap_chown" "cap_setuid")
 CAP_DESCRIPTION=(
     "File reads! Available!"
@@ -45,6 +47,8 @@ function usage() {
 
     echo -e "  --help                            Show Help Message (or run with no arguments)"
     echo -e " Operation Modes => [\033[31;1msudo, \033[31;1mcapabilities\033[0m, \033[31;1msuid\033[0m, \033[31;1mrev_shell\033[0m, \033[31;1mfile_read\033[0m, \033[31;1mdownload\033[0m]\n"
+
+    echo -e " \033[37;1mVersion:\033[0m ${VERSION}\n"
 
     exit 1
 }
