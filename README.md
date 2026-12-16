@@ -40,6 +40,9 @@ GTFO Toolkit helps identify binaries associated with potentially insecure privil
 
 - **File Read:** Assessment of potential unauthorized access to privileged files.
 
+- **Download:** Using misconfigured binaries to download remote files to the target machine.
+
+
 The security impact of each technique depends on the binary, its permissions, and the target environment.
 
 ## Exploitation
