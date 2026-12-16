@@ -5,7 +5,7 @@
 
 <div align="left">
 
-  [![License: GPL-2.0](https://img.shields.io/badge/License-GPL--2.0-blue.svg)](https://opensource.org/licenses/GPL-2.0)
+  [![License: GPL-2.0](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/GPL-2.0)
   ![Language](https://img.shields.io/badge/Language-Shell%20Script-darkgreen)
   ![Category](https://img.shields.io/badge/Category-Privilege%20Escalation-brown)
   ![Platform](https://img.shields.io/badge/Platform-Linux-yellow)
